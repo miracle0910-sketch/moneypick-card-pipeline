@@ -81,10 +81,10 @@ def get_issuer_sources() -> list[dict]:
         {
             "key": "shinhan",
             "name": "신한카드",
-            "url": "",  # 예: 공개 카드 목록 URL
-            "item_selector": ".card-item",
-            "name_selector": ".card-name",
-            "summary_selector": ".card-benefit",
+            "url": "https://www.shinhancard.com/pconts/html/card/credit/CONFM70002/CONFM70002R01.html?crustMenuId=ms223",  # 예: 공개 카드 목록 URL
+            "item_selector": "li.product-section__item",
+            "name_selector": ".card__footer",
+            "summary_selector": ".card__benefits",
         },
         {
             "key": "samsung",
