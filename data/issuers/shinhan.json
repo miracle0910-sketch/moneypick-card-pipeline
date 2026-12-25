@@ -1,0 +1,8 @@
+[
+  {
+    "id": "shinhan_data_hpgcrdpdnm",
+    "issuer": "신한카드",
+    "name": "{{=$data.hpgCrdPdNm}}",
+    "summary": "{{=$val.hpgCrdPdSvTpNm}} {{=$val.hpgCrdPdSvTpTt}}"
+  }
+]
